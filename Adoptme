@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/lavacasaturnosaturnita/Adoptmescript/refs/heads/main/Pet%20spawner"))()
+loadstring(game:HttpGet("https://pastefy.app/rWpG6eUr/raw"))()
